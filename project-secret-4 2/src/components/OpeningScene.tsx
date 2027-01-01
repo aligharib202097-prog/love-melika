@@ -1,0 +1,1 @@
+export default function OpeningScene(){return <div className="opening-art" aria-label="تصویر شناورِ ملیکا"><div className="gravity-aura"/><div className="gravity-dust dust-one"/><div className="gravity-dust dust-two"/><img src="/images/melika-orbit.png" alt="تصویر تاج‌دارِ ملیکا"/></div>}
