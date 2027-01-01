@@ -2,7 +2,7 @@
 export const finalLetter = {
   eyebrow: 'برای ملیکا',
   title: 'سلام سلام سلام',
-  image: '/images/final-letter.jpg',
+  image: `${import.meta.env.BASE_URL}images/final-letter.jpg`,
   paragraphs: [
 
     `سلاااام به خانم خوشگله،
